@@ -1,0 +1,27 @@
+PODS:
+  - composeApp (1.0):
+    - GoogleMaps (= 8.0.0)
+  - GoogleMaps (8.0.0):
+    - GoogleMaps/Maps (= 8.0.0)
+  - GoogleMaps/Base (8.0.0)
+  - GoogleMaps/Maps (8.0.0):
+    - GoogleMaps/Base
+
+DEPENDENCIES:
+  - composeApp (from `../composeApp`)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - GoogleMaps
+
+EXTERNAL SOURCES:
+  composeApp:
+    :path: "../composeApp"
+
+SPEC CHECKSUMS:
+  composeApp: 2ae91f1f5b9b94a775aa74914962b63aa3b0eb14
+  GoogleMaps: 0dce473ab18742d0f327887853630927cbee9127
+
+PODFILE CHECKSUM: 21016e84079cc2c8b94295c1e40491f042ad028f
+
+COCOAPODS: 1.16.2
